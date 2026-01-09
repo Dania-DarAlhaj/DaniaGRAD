@@ -1,0 +1,171 @@
+/* === General page styling === */
+.owner-details-page {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+}
+
+/* === Navbar styling === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2c3e50;
+  padding: 10px 20px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-left button,
+.navbar-right button {
+  background: transparent;
+  border: none;
+  color: white;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 5px 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar-left button:hover,
+.navbar-right button:hover {
+  background-color: #34495e;
+  border-radius: 5px;
+}
+
+.logout-btn {
+  background-color: #e74c3c;
+  padding: 5px 12px;
+  border-radius: 5px;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}
+
+/* === Owner & Hall Details Section === */
+.owner-details-page h2 {
+  margin-top: 20px;
+  color: #2c3e50;
+}
+
+.edit-btn,
+.save-btn,
+.add-booking-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px 0;
+  font-size: 14px;
+  transition: background 0.2s ease-in-out;
+}
+
+.edit-btn:hover,
+.save-btn:hover,
+.add-booking-btn:hover {
+  background-color: #2980b9;
+}
+
+/* === Form Styling === */
+.section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.section p {
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.section label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #34495e;
+}
+
+.section input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* === Hall Card Styling === */
+.hall-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.hall-card label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.hall-card input {
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* === Hall Images Styling === */
+.hall-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.hall-images img {
+  width: 200px;   /* fixed width */
+  height: 150px;  /* fixed height */
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* === Booking Section === */
+.booking-section {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.booking-section label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.booking-section input[type="date"] {
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  font-size: 14px;
+}
